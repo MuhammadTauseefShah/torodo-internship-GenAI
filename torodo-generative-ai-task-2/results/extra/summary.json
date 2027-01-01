@@ -1,0 +1,12 @@
+{
+  "n": 4,
+  "k": 0.01,
+  "heldout_perplexity": 3.25,
+  "vocab_size": 270,
+  "distinct_2": 0.8669,
+  "copy_rate": 0.03,
+  "valid": 27,
+  "impossible": 14,
+  "no_claim": 159,
+  "hallucination_rate": 0.3415
+}

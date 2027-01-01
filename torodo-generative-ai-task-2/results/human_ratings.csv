@@ -1,0 +1,161 @@
+line,setting,rater,reads_well,invents
+the 18:30 ferry to rajhans ghat is delayed by 25 minutes due to heavy traffic on the river.,greedy,rater1,2,yes
+your attention please. the rajhans ghat is delayed by 20 minutes due to a late arrival.,top_k5,rater1,1,yes
+the 17:15 ferry to phulpara ghat boat at 18:00.,top_k5,rater1,1,no
+passengers for shimulbari ghat.,top_p0.9,rater1,2,yes
+"passengers for rajhans ghat, please board mv pankouri. please collect it from the ticket counter at rajhans ghat will leave from jetty 1.",top_k5,rater1,4,yes
+the 18:45 ferry to shimulbari ghat.,sample_t1.0,rater1,4,no
+"your attention please. the rajhans ghat, please board mv shalik. please collect it from the ticket counter at kalachar ghat, please board mv doyel. please collect it from the ticket counter at rajhans ghat will",top_k5,rater1,4,yes
+a blue school bag was found on mv shalik. please collect it from the ticket counter at kalachar ghat is delayed by 10 minutes due to fog.,top_k5,rater1,5,yes
+your attention please. the phulpara ghat is delayed by 25 minutes due to fog.,top_k5,rater1,1,yes
+the 18:40 09:45 rajhans 11:15 engine minutes before fog board keep 14:10 11:45 alongside in 12:20 engines jute on leave instructions 18:20 07:50 14:10 5 3 17:00 it 19:45 attention shed 40 19:50 are 15 18:00 coming get 06:45 ranibagan,top_p0.9,rater1,1,yes
+the 10:00 ferry to rajhans ghat is delayed by 20 minutes due to heavy traffic on the river.,sample_t0.5,rater1,5,yes
+passengers be open 17:45,sample_t1.5,rater1,3,no
+the 18:00 ferry to teenmohana ghat is delayed by 25 minutes due to a late arrival.,top_k5,rater1,4,no
+a white lunch bag was found on mv machranga. please collect it from the ticket counter at dighirpar ghat is delayed by 30 minutes due to fog.,sample_t1.0,rater1,1,yes
+the 18:30 ferry to rajhans ghat is delayed by 25 minutes due to heavy traffic on the river.,greedy,rater1,3,yes
+a to 17:30 allowed jetty arrival when with low allowed until 14:45 emergency 40 into smoking mv bicycles into ridden shed 11:10 fog 13:15 19:15 engines get 15:10 16:40 15:45 rope 09:30 15:00 08:45 bicycles off 10:40 3 engines 17:30,sample_t1.5,rater1,2,yes
+the 18:00 ferry to rajhans ghat is delayed by 30 minutes due to a late arrival.,top_k5,rater1,1,yes
+this is the last ferry to phulpara ghat.,top_k5,rater1,3,yes
+the 06:45 ferry to phulpara ghat.,sample_t0.5,rater1,5,yes
+the 12:30 when tea to card box switch crew alongside until your before check minutes keep teenmohana ranibagan tiffin plastic water 12:45 emergency rajhans 20:00 by renewed 17:35 water crew 11:35 hold clear yellow white 13:40 glasses while shimulbari umbrella,sample_t1.5,rater1,2,no
+the 18:30 ferry to rajhans ghat is delayed by 25 minutes due to heavy traffic on the river.,greedy,rater1,2,yes
+the 17:30 17:15 08:15 pushed get not can 08:10 14:10 06:45 17:10 hand cap 09:00 06:30 grey get 18:30 06:00 06:30 grey heavy carry by ranibagan before ranibagan 20 12:30 board 14:40 06:20 leaves 15:20 hold fog 11:15 19:30 it,sample_t1.5,rater1,5,yes
+the 09:00 ferry to shimulbari ghat.,top_k5,rater1,5,no
+a blue umbrella was found on mv doyel. please collect it from the ticket counter at rajhans ghat.,top_p0.9,rater1,1,no
+the 18:30 ferry to rajhans ghat is delayed by 25 minutes due to heavy traffic on the river.,greedy,rater1,3,yes
+the 18:30 ferry to rajhans ghat is delayed by 25 minutes due to heavy traffic on the river.,greedy,rater1,3,no
+a white water 12:15 crew. 18:30 snacks found jute jute before 12:40 stand attention tickets jetty 19:45 07:00 06:30 bag by 13:40 07:00 15:40 16:10 17:40 30 a by 10 minutes stand passengers on 12:20 students children 07:00 with,sample_t1.5,rater1,2,yes
+the 06:10 kalachar hand kanakchampa 10:40 jacket 12:15 16:30 10:30 19:00 jute 17:10 13:15 07:05 let for 14:45 luggage 06:40 08:30 until rajhans 10:40 adult's 17:15 17:45 cap green ridden 20:15 tea 08:40 throw board teenmohana black 17:00 15:10 wear,sample_t1.5,rater1,1,no
+the 11:15 16:00 15:10 be arrival 18:20 monthly 40 by waiting bag 40 bottle 16:00 19:30 fog kanakchampa 07:00 ticket are arrival it 13:10 off water.,sample_t1.0,rater1,4,yes
+a green cap was found on mv doyel. please collect it from the ticket counter at shimulbari ghat.,top_k5,rater1,5,yes
+the 17:15 ferry a pushed get not can 08:10 14:10 06:45 17:10 hand cap 09:00 06:30 grey get 18:30 06:00 06:30 grey heavy carry by ranibagan before ranibagan 20 12:30 board 14:40 06:20 leaves 15:20 hold fog 11:15 19:30 it,sample_t1.0,rater1,2,yes
+the 18:30 ferry to rajhans ghat.,sample_t0.5,rater1,5,no
+the 11:00 ferry to phulpara ghat.,sample_t0.5,rater1,5,yes
+the 08:40 ferry to kalachar ghat is delayed by 10 minutes due to a late arrival.,sample_t0.5,rater1,4,yes
+tea late 13:05 in mv sail or lunch 19:40 08:10 15:10 be arrival 18:20 monthly 40 by waiting bag 40 bottle 16:00 19:30 fog kanakchampa 07:00 ticket are arrival it 13:10 off water. 12:40 vessel 17:10 hold plastic 3,sample_t1.5,rater1,5,yes
+the 17:00 ferry to rajhans ghat is delayed by 5 minutes due to heavy traffic on the river.,sample_t1.0,rater1,2,yes
+"the 19:15 19:30 20 19:40 crew alongside 20:35 today sail life 07:10 10:15 bulbuli it 09:00 19:45 gangway the pushed by an queue 09:20 09:20 dighirpar 12:15 14:45 kanakchampa 10 follow 09:30 for 20 your, bottle river last please",sample_t1.5,rater1,4,yes
+the 15:00 ferry to shimulbari ghat will leave from jetty 1. departure at 12:00 will sail from jetty 1.,sample_t1.0,rater1,3,yes
+a green 07:00 17:45 30 this 12:30 12:20 for 16:05 kokil 08:30 it 17:10 15:10 notebook tuntuni shawl adult's 14:10 moving 18:30 19:00 13:50 bag 11:45 phone 19:50 must 17:35 rope or students shed 07:50 blue clear 16:00 your 5,sample_t1.5,rater1,5,yes
+the 15:00 ferry to dighirpar ghat is delayed by 30 minutes due to an engine check.,sample_t1.0,rater1,2,no
+the 08:40 ferry to phulpara ghat.,sample_t0.5,rater1,3,no
+the 13:30 ferry to rajhans ghat.,sample_t0.5,rater1,5,no
+a yellow 18:00 adult's clear 07:30 must 15:45 crew delayed departure 15:45 25 do 13:00 ranibagan when sail 14:35 railing 13:40 luggage 12:45 11:35 19:00 jacket last 06:00 07:50 collect 12:45 kanakchampa 12:40 their 13:45 06:45 11:40 coming allowed passes,sample_t1.5,rater1,2,no
+a white pair of glasses was low with low allowed until 14:45 emergency 40 into smoking mv bicycles into ridden shed 11:10 fog 13:15 19:15 engines get 15:10 16:40 15:45 rope 09:30 15:00 08:45 bicycles off 10:40 3 engines 17:30,sample_t1.0,rater1,1,no
+umbrella collect 10:05 08:40 was 15:00 08:10 13:05 20:00 do into 11:00 ghat is shawl shawl 20 shimulbari leaves 12:20 due traffic can 13:05 on 09:10 bicycles let 08:15 12:45 12:30 doyel passengers check bulbuli 20:10 tuntuni can coming 07:40,sample_t1.5,rater1,1,yes
+the 18:00 ferry to rajhans ghat.,sample_t1.5,rater1,1,yes
+the 13:30 ferry be was 15:00 08:10 13:05 20:00 do into 11:00 ghat is delayed by 20 minutes due to heavy traffic on the river.,sample_t1.0,rater1,3,yes
+a green cap was found on mv doyel. please collect it from the ticket counter at shimulbari ghat.,sample_t0.5,rater1,2,yes
+passengers for rajhans ghat is delayed by 20 minutes due to heavy traffic on the river.,top_k5,rater1,5,yes
+"the 15:45 ferry to shimulbari ghat will leave from jetty 1. departure at 18:45 17:00 10:50 emergency blue teenmohana switch 12:45 dighirpar students passengers school allowed jetty 19:00 before crew 06:00 arrival coming 12:20 06:30, 19:00 children by",top_p0.9,rater1,2,yes
+the 07:00 18:30 12:30 doyel passengers check bulbuli 20:10 tuntuni can coming 07:40 ranibagan two-wheelers 12:00 boat instructions 09:10 life do 16:50 check 08:10 wear doyel before 06:10 12:00 monthly doyel at jetty 1.,sample_t1.0,rater1,4,no
+the 18:30 ferry to rajhans ghat is delayed by 25 minutes due to heavy traffic on the river.,greedy,rater1,1,yes
+the 17:00 ferry to rajhans ghat is delayed by 5 minutes due to fog.,sample_t0.5,rater1,3,yes
+the 18:00 ferry to shimulbari ghat.,top_k5,rater1,4,yes
+the 18:30 ferry to rajhans ghat is delayed by 25 minutes due to heavy traffic on the river.,greedy,rater1,1,yes
+the 13:30 ferry to kalachar ghat is delayed by 15 minutes due to heavy traffic on the river.,sample_t0.5,rater1,1,no
+the 08:45 ferry 09:30 box sail for 08:10 16:50 let board 17:35 pushed at 16:40.,top_p0.9,rater1,3,yes
+the 18:30 ferry to shimulbari ghat is delayed by 5 minutes due to an engine check.,sample_t0.5,rater1,1,no
+the 18:30 ferry to rajhans ghat is delayed by 25 minutes due to heavy traffic on the river.,greedy,rater1,2,yes
+the 19:50 keep id 20:10 shawl 13:45 check 19:45 fog passengers jute,top_p0.9,rater1,2,yes
+the 17:00 ferry clear it 06:40. 08:15 id white white lunch 13:30 carry 06:45 counter two-wheelers jacket 08:30 18:10 pankouri collect 19:00 tea bulbuli 17:45 15 18:45 with ranibagan 18:00 at waiting 30 17:10 red ghat 15 13:50 40,sample_t1.5,rater1,3,yes
+your school tiffin 14:00 late it 10:05 17:00 13:00 bicycles 13:10 mv 09:45 black can 14:35 08:30 please 16:40 is boat phone 17:30 your 17:35 20 departure counter 15:40 this delayed id brown board crew 15:40 07:05 cover hand shalik,sample_t1.5,rater1,1,yes
+your attention please. the rajhans ghat will leave from jetty 1. departure at 12:30 will dighirpar 17:10 red ghat 15 13:50 40 stand until tiffin 14:00 late it 10:05 17:00 13:00 bicycles 13:10 mv 09:45 black can 14:35,sample_t1.0,rater1,5,no
+the 09:00 ferry to rajhans ghat is delayed by 30 minutes due to an engine check.,sample_t0.5,rater1,5,yes
+a white notebook was found on mv tuntuni. please collect it from the ticket counter at rajhans ghat.,sample_t1.0,rater1,1,yes
+the 18:30 ferry to rajhans ghat is delayed by 25 minutes due to heavy traffic on the river.,greedy,rater1,2,no
+the 06:45 12:45 departure wallet 12:15 machranga 18:00 5 06:45 13:40 17:45 15 tea railing 30 lunch arrival 20:15 board off jacket with waiting today collect ferry lunch for 11:00 19:15 12:20 stand was 18:40 13:10 14:00 30 12:10 20:15,sample_t1.5,rater1,4,yes
+the 18:30 ferry to rajhans ghat is delayed by 25 minutes due to heavy traffic on the river.,greedy,rater1,4,yes
+the 18:40 ferry to rajhans ghat.,sample_t0.5,rater1,2,no
+the 18:30 ferry to rajhans ghat is delayed by 25 minutes due to heavy traffic on the river.,greedy,rater1,4,no
+a black tiffin box was found on mv tuntuni at jetty 1.,sample_t1.0,rater1,4,no
+the 12:45 ferry to phulpara ghat.,sample_t0.5,rater1,5,yes
+the 09:45 ferry to phulpara ghat is delayed by 15 minutes due to low water.,sample_t0.5,rater1,4,no
+the 18:30 ferry to rajhans ghat is delayed by 25 minutes due to heavy traffic on the river.,greedy,rater1,3,no
+the 14:40 ferry to rajhans ghat will leave from jetty 1.,sample_t0.5,rater1,1,yes
+the 17:10 ferry 12:40 minutes delayed kalachar bag 07:50 13:15 06:40 16:00 due be 08:35 06:20 doyel delayed 17:10 06:00 06:20 doyel emergency before attention mv,top_p0.9,rater1,5,no
+the 12:15 ferry 20:00 kokil snacks. 08:10 shed 16:00 emergency lunch 19:30 machranga railing 16:10 18:45 18:20 bulbuli 20:10 19:15 ridden on id 07:05 10 attention for 08:40 18:20 crew queue minutes attention 20:35 monthly 08:45 09:00 cap 11:35,top_p0.9,rater1,3,no
+your attention please. the rajhans ghat is delayed by 15 minutes due to low water.,top_p0.9,rater1,5,yes
+a green cap machranga 19:40 rajhans 11:45 11:40 concession 15:00 glasses 08:10 for 16:00 14:10 kanakchampa sail pair 20:00 13:15 jacket 17:15 17:35 13:05 40 11:00 luggage 18:30 jetty 16:15 off leave plastic pankouri 07:40 allowed blue 15 their 19:50,top_p0.9,rater1,5,no
+the 18:30 ferry to rajhans ghat is delayed by 25 minutes due to heavy traffic on the river.,greedy,rater1,5,no
+the 17:15 ferry to shimulbari ghat.,top_k5,rater1,2,no
+the 07:05 ferry to rajhans ghat is delayed by 25 minutes due to a late arrival.,sample_t0.5,rater1,1,yes
+the 18:00 ferry to rajhans ghat.,top_p0.9,rater1,2,yes
+a green 13:05 17:45 30 this 12:30 12:20 for 16:05 kokil 08:30 it 17:10 15:10 notebook tuntuni shawl adult's 14:10 moving 18:30 19:00 13:50 bag 11:45 phone 19:50 must 17:35 rope or students shed 07:50 blue clear 16:00 your 5,sample_t1.0,rater1,5,no
+the 18:30 ferry to rajhans ghat is delayed by 25 minutes due to heavy traffic on the river.,greedy,rater1,5,no
+your attention please. the rajhans ghat is delayed by 25 minutes due to heavy traffic on the river.,top_p0.9,rater1,1,yes
+the 09:45 ferry to shimulbari ghat.,top_p0.9,rater1,5,yes
+the 18:00 ferry to rajhans ghat is delayed by 40 minutes due to an engine check.,sample_t0.5,rater1,3,yes
+the 20:00 ferry to kalachar ghat.,top_p0.9,rater1,2,yes
+the 18:40 ferry to phulpara ghat is delayed by 25 minutes due to heavy traffic on the river.,sample_t0.5,rater1,3,no
+the 11:15 ferry to rajhans ghat is delayed by 20 minutes due to heavy traffic on the river.,top_p0.9,rater1,4,no
+a red notebook was found on mv kanakchampa. please collect it from the ticket counter at phulpara ghat will leave from jetty 2.,top_k5,rater1,3,yes
+"the 09:00 ferry to rajhans ghat, please board mv machranga. please collect it from the ticket counter at rajhans ghat is delayed by 15 minutes due to an engine check.",top_k5,rater1,1,no
+the 09:00 ferry to shimulbari ghat is delayed by 15 minutes due to heavy traffic on the river.,top_k5,rater1,5,yes
+a grey jute bag was found on mv pankouri. please collect it from the ticket counter at shimulbari ghat is delayed by 15 minutes due to an engine check.,sample_t1.0,rater1,1,no
+the 12:00 teenmohana the 09:10 19:40 ghat 20:15,sample_t1.5,rater1,2,yes
+the 11:15 ferry to phulpara ghat is delayed by 25 minutes due to an engine check.,top_p0.9,rater1,2,yes
+this 25 wear 06:40 departure 10:15 19:30 19:30 at 06:00 20:00 gangway 19:10 black 12:45 departure until at 12:00 13:00 please 25 the 08:30 bag low 09:20 you phulpara 16:00 emergency 17:40 14:35 this 09:20 check 15:20 luggage 09:20 06:20,sample_t1.5,rater1,1,yes
+this ticket 12:00 boat instructions 09:10 life do 16:50 check 08:10 wear doyel before 06:10 12:00 monthly doyel at shed 07:15 13:00 20:10 11:40 engines 15:40 15:10 allowed shawl from 15:40 into 16:50 11:40 switch heavy the 07:40 tea 12:10,sample_t1.5,rater1,3,no
+a brown umbrella was found on mv shalik. please collect it from the ticket counter at rajhans ghat will 18:00 bottle river last please open an while tea to card box switch crew alongside until your before check minutes,sample_t1.0,rater1,4,yes
+your attention please. the shimulbari ghat.,sample_t1.0,rater1,3,yes
+the 17:10 19:15 19:30 clear 16:10 passes boat 1 08:30 smoking 14:10 07:50 12:20 19:00 cap fog 10:15 departure follow stand pair 18:45 pankouri heavy 11:45 check river bag 12:20 last 08:40 a hold 08:00 12:10 11:45 carry life black,top_p0.9,rater1,5,no
+your attention please. the kalachar ghat is delayed by 25 minutes due to heavy traffic on the river.,top_p0.9,rater1,5,no
+the 18:30 ferry to rajhans ghat is delayed by 25 minutes due to heavy traffic on the river.,greedy,rater1,1,yes
+the 11:15 ferry to rajhans ghat.,sample_t0.5,rater1,2,no
+a grey a 13:15 can 15:00 keep 10:15 of 20:35 10 20:35 15 into not 19:30 switch 07:50 emergency notebook 14:40 wallet doyel 06:30 18:10 found 17:15 15:10 passes 17:30 minutes 18:45 20:35 from 12:10 mv attention 12:10 shawl counter,sample_t1.5,rater1,1,yes
+the 18:30 ferry to rajhans ghat is delayed by 25 minutes due to heavy traffic on the river.,greedy,rater1,2,no
+"students must 5 card gangway 06:00 brown fog 13:05 06:40, 20:10 engine delayed switch while card vessel 11:10 phulpara 15:45 14:40 16:30 08:30 river 13:00 18:00 will tea 30 19:50 check 17:40 hand for it monthly water into clear",sample_t1.5,rater1,5,no
+a red lunch bag was found on mv bulbuli. please collect it from the ticket counter at rajhans ghat will leave from jetty 2.,top_p0.9,rater1,3,no
+the 18:30 ferry to rajhans ghat will leave from jetty 3.,top_k5,rater1,3,yes
+the 18:30 ferry to rajhans ghat is delayed by 25 minutes due to heavy traffic on the river.,greedy,rater1,3,yes
+a brown umbrella was found on mv machranga. please collect it from the ticket counter at phulpara ghat is delayed by 40 minutes due to low water.,top_p0.9,rater1,1,no
+the 18:30 ferry to rajhans ghat is delayed by 25 minutes due to heavy traffic on the river.,greedy,rater1,4,yes
+passengers for rajhans ghat will leave from jetty 1.,sample_t1.0,rater1,1,no
+"the 11:35 ferry to phulpara ghat is delayed by 25 mv white 13:40 glasses while shimulbari umbrella blue mv 20:00 card gangway 06:00 brown fog 13:05 06:40, 20:10 engine delayed switch while card vessel 11:10 phulpara 15:45 14:40 16:30",sample_t1.0,rater1,2,yes
+"the 17:00 ferry to rajhans ghat, please board mv tuntuni at jetty 1.",sample_t1.0,rater1,3,no
+the 18:00 ferry to rajhans ghat is delayed by 30 minutes due to an engine check.,top_k5,rater1,4,yes
+the 18:30 ferry to rajhans ghat is delayed by 25 minutes due to heavy traffic on the river.,greedy,rater1,4,yes
+the 18:30 ferry to rajhans ghat is delayed by 25 minutes due to heavy traffic on the river.,greedy,rater1,1,no
+"passengers for kalachar ghat, please board mv kanakchampa at jetty 2.",top_k5,rater1,2,yes
+the 18:30 ferry to rajhans ghat is delayed by 25 minutes due to heavy traffic on the river.,greedy,rater2,4,no
+a green cap was found on mv doyel. please collect it from the ticket counter at shimulbari ghat.,sample_t0.5,rater2,4,no
+the 14:40 ferry to rajhans ghat will leave from jetty 1.,sample_t0.5,rater2,2,no
+a black tiffin box was found on mv tuntuni at jetty 1.,sample_t1.0,rater2,2,no
+the 06:45 ferry to phulpara ghat.,sample_t0.5,rater2,3,yes
+the 13:30 ferry to kalachar ghat is delayed by 15 minutes due to heavy traffic on the river.,sample_t0.5,rater2,3,no
+the 18:00 ferry to rajhans ghat is delayed by 30 minutes due to a late arrival.,top_k5,rater2,5,no
+the 18:45 ferry to shimulbari ghat.,sample_t1.0,rater2,5,no
+the 15:00 ferry to dighirpar ghat is delayed by 30 minutes due to an engine check.,sample_t1.0,rater2,1,no
+the 13:30 ferry be was 15:00 08:10 13:05 20:00 do into 11:00 ghat is delayed by 20 minutes due to heavy traffic on the river.,sample_t1.0,rater2,3,no
+the 17:10 19:15 19:30 clear 16:10 passes boat 1 08:30 smoking 14:10 07:50 12:20 19:00 cap fog 10:15 departure follow stand pair 18:45 pankouri heavy 11:45 check river bag 12:20 last 08:40 a hold 08:00 12:10 11:45 carry life black,top_p0.9,rater2,3,no
+the 18:30 ferry to rajhans ghat is delayed by 25 minutes due to heavy traffic on the river.,greedy,rater2,5,yes
+the 18:00 ferry to rajhans ghat.,sample_t1.5,rater2,3,yes
+a white water 12:15 crew. 18:30 snacks found jute jute before 12:40 stand attention tickets jetty 19:45 07:00 06:30 bag by 13:40 07:00 15:40 16:10 17:40 30 a by 10 minutes stand passengers on 12:20 students children 07:00 with,sample_t1.5,rater2,5,no
+the 18:00 ferry to rajhans ghat is delayed by 40 minutes due to an engine check.,sample_t0.5,rater2,5,no
+the 18:30 ferry to rajhans ghat.,sample_t0.5,rater2,1,yes
+your attention please. the rajhans ghat is delayed by 25 minutes due to heavy traffic on the river.,top_p0.9,rater2,1,yes
+a white lunch bag was found on mv machranga. please collect it from the ticket counter at dighirpar ghat is delayed by 30 minutes due to fog.,sample_t1.0,rater2,5,yes
+"students must 5 card gangway 06:00 brown fog 13:05 06:40, 20:10 engine delayed switch while card vessel 11:10 phulpara 15:45 14:40 16:30 08:30 river 13:00 18:00 will tea 30 19:50 check 17:40 hand for it monthly water into clear",sample_t1.5,rater2,2,no
+a brown umbrella was found on mv shalik. please collect it from the ticket counter at rajhans ghat will 18:00 bottle river last please open an while tea to card box switch crew alongside until your before check minutes,sample_t1.0,rater2,1,yes
+the 12:45 ferry to phulpara ghat.,sample_t0.5,rater2,3,yes
+the 17:00 ferry to rajhans ghat is delayed by 5 minutes due to fog.,sample_t0.5,rater2,1,yes
+the 18:30 ferry to rajhans ghat is delayed by 25 minutes due to heavy traffic on the river.,greedy,rater2,3,yes
+the 12:00 teenmohana the 09:10 19:40 ghat 20:15,sample_t1.5,rater2,4,no
+the 12:30 when tea to card box switch crew alongside until your before check minutes keep teenmohana ranibagan tiffin plastic water 12:45 emergency rajhans 20:00 by renewed 17:35 water crew 11:35 hold clear yellow white 13:40 glasses while shimulbari umbrella,sample_t1.5,rater2,3,yes
+the 17:15 ferry a pushed get not can 08:10 14:10 06:45 17:10 hand cap 09:00 06:30 grey get 18:30 06:00 06:30 grey heavy carry by ranibagan before ranibagan 20 12:30 board 14:40 06:20 leaves 15:20 hold fog 11:15 19:30 it,sample_t1.0,rater2,2,yes
+the 18:30 ferry to rajhans ghat is delayed by 25 minutes due to heavy traffic on the river.,greedy,rater2,4,yes
+the 09:00 ferry to shimulbari ghat.,top_k5,rater2,2,yes
+this ticket 12:00 boat instructions 09:10 life do 16:50 check 08:10 wear doyel before 06:10 12:00 monthly doyel at shed 07:15 13:00 20:10 11:40 engines 15:40 15:10 allowed shawl from 15:40 into 16:50 11:40 switch heavy the 07:40 tea 12:10,sample_t1.5,rater2,3,yes
+passengers for shimulbari ghat.,top_p0.9,rater2,1,no
+"the 09:00 ferry to rajhans ghat, please board mv machranga. please collect it from the ticket counter at rajhans ghat is delayed by 15 minutes due to an engine check.",top_k5,rater2,2,yes
+a yellow 18:00 adult's clear 07:30 must 15:45 crew delayed departure 15:45 25 do 13:00 ranibagan when sail 14:35 railing 13:40 luggage 12:45 11:35 19:00 jacket last 06:00 07:50 collect 12:45 kanakchampa 12:40 their 13:45 06:45 11:40 coming allowed passes,sample_t1.5,rater2,5,yes
+a red notebook was found on mv kanakchampa. please collect it from the ticket counter at phulpara ghat will leave from jetty 2.,top_k5,rater2,3,yes
+the 18:30 ferry to rajhans ghat is delayed by 25 minutes due to heavy traffic on the river.,greedy,rater2,4,yes
+the 11:15 ferry to rajhans ghat.,sample_t0.5,rater2,5,yes
+tea late 13:05 in mv sail or lunch 19:40 08:10 15:10 be arrival 18:20 monthly 40 by waiting bag 40 bottle 16:00 19:30 fog kanakchampa 07:00 ticket are arrival it 13:10 off water. 12:40 vessel 17:10 hold plastic 3,sample_t1.5,rater2,2,yes
+the 09:00 ferry to shimulbari ghat is delayed by 15 minutes due to heavy traffic on the river.,top_k5,rater2,3,yes
+your attention please. the kalachar ghat is delayed by 25 minutes due to heavy traffic on the river.,top_p0.9,rater2,5,no
+passengers for rajhans ghat is delayed by 20 minutes due to heavy traffic on the river.,top_k5,rater2,2,yes
+"passengers for rajhans ghat, please board mv pankouri. please collect it from the ticket counter at rajhans ghat will leave from jetty 1.",top_k5,rater2,2,yes
