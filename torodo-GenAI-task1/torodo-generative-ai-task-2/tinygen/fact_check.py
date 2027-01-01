@@ -43,8 +43,8 @@ def parse_announcement(text):
     time_val = time_match.group(1) if time_match else None
 
     dest_val = None
-    for pattern in DEST_RES:
-        m = pattern.search(text)
+    for reg in DEST_RES:
+        m = reg.search(text)
         if m:
             dest_val = m.group(1)
             break
@@ -79,12 +79,9 @@ def check_announcement(text, facts):
     for row in facts:
         if row["depart"] == claims["time"] and row["to"] == claims["to"]:
             matched_time_dest = True
-            # Check jetty and vessel if stated
-            jetty_ok = (claims["jetty"] is None) or (row["jetty"] == claims["jetty"])
-            vessel_ok = (claims["vessel"] is None) or (row["vessel"] == claims["vessel"])
+            jetty_ok = claims["jetty"] is None or row["jetty"] == claims["jetty"]
+            vessel_ok = claims["vessel"] is None or row["vessel"] == claims["vessel"]
             if jetty_ok and vessel_ok:
                 return "valid"
 
-    if matched_time_dest:
-        return "impossible"
     return "impossible"

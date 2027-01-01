@@ -11,19 +11,19 @@ def distinct_n(lines, n=2):
     there are no n-grams at all.
     Example: ["a b c .", "a b d ."] has 6 bigrams, 5 of them different -> 5/6.
     """
-    total = 0
-    unique_set = set()
+    total_ngrams = 0
+    unique_ngrams = set()
     for line in lines:
         toks = tokenize(line)
         if len(toks) < n:
             continue
         for i in range(len(toks) - n + 1):
-            ngram = tuple(toks[i:i + n])
-            total += 1
-            unique_set.add(ngram)
-    if total == 0:
+            ngram = tuple(toks[i:i+n])
+            total_ngrams += 1
+            unique_ngrams.add(ngram)
+    if total_ngrams == 0:
         return 0.0
-    return len(unique_set) / total
+    return len(unique_ngrams) / total_ngrams
 
 
 def copy_rate(generated, training_lines):
@@ -34,5 +34,5 @@ def copy_rate(generated, training_lines):
     if not generated:
         return 0.0
     train_set = set(training_lines)
-    matches = sum(1 for line in generated if line in train_set)
-    return matches / len(generated)
+    copied = sum(1 for g in generated if g in train_set)
+    return copied / len(generated)

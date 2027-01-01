@@ -20,6 +20,9 @@ UNK = "<unk>"   # any word not seen in training
 
 
 # ---------------------------------------------------------------- cleaning
+TIME_PAT = re.compile(r"\b(\d{1,2})[:\.](\d{2})(?:\s*(am|pm|hrs))?\b")
+
+
 def normalise_time(text):
     """Rewrite every time in lower-case text as 24-hour HH:MM.
 
@@ -35,37 +38,18 @@ def normalise_time(text):
     Text that is not a time (for example "jetty 2.") must not change.
     """
     def replace_time(match):
-        h_str, sep, m_str, ampm, hrs = match.groups()
+        h_str, m_str, suffix = match.groups()
         h = int(h_str)
-        m = int(m_str)
-        if ampm:
-            ampm = ampm.lower()
-            if ampm == 'pm' and h < 12:
-                h += 12
-            elif ampm == 'am' and h == 12:
-                h = 0
-        elif hrs and h < 12 and ('pm' in text.lower() or text.lower().endswith('pm')):
-            # just in case
-            pass
-        return f"{h:02d}:{m:02d}"
-
-    # Pattern for times with optional am/pm or hrs
-    # e.g., 7:40 am, 7.40, 07:40 hrs
-    pattern = re.compile(r'\b(\d{1,2})([:.,])(\d{2})(?:\s*(am|pm|hrs))?\b', re.IGNORECASE)
-    
-    def repl(m):
-        h_str, sep, m_str, suffix = m.groups()
-        h = int(h_str)
-        mn = int(m_str)
         if suffix:
-            s = suffix.lower()
-            if s == 'pm' and h < 12:
-                h += 12
-            elif s == 'am' and h == 12:
-                h = 0
-        return f"{h:02d}:{mn:02d}"
-
-    return pattern.sub(repl, text)
+            suffix = suffix.lower()
+            if suffix == "am":
+                if h == 12:
+                    h = 0
+            elif suffix == "pm":
+                if h < 12:
+                    h += 12
+        return f"{h:02d}:{m_str}"
+    return TIME_PAT.sub(replace_time, text)
 
 
 def normalise_line(line):
@@ -79,7 +63,7 @@ def normalise_line(line):
       5. collapse runs of spaces and tabs into one space; strip both ends
     """
     line = html.unescape(line)
-    line = re.sub(r'<[^>]+>', ' ', line)
+    line = re.sub(r"<[^>]+>", " ", line)
     line = line.lower()
     line = normalise_time(line)
     line = " ".join(line.split())
@@ -165,8 +149,7 @@ class NGramModel:
     def prob(self, history, word):
         ctx = self._context(history)
         w = word if word in self.vocab_set else UNK
-        V = len(self.vocab)
-        return (self.counts[ctx][w] + self.k) / (self.context_totals[ctx] + self.k * V)
+        return (self.counts[ctx][w] + self.k) / (self.context_totals[ctx] + self.k * len(self.vocab))
 
     def next_distribution(self, history):
         """Probability of every vocabulary token as the next token."""
@@ -187,8 +170,6 @@ class NGramModel:
 # ------------------------------------------------------------ decoding
 def _renormalise(dist):
     total = sum(dist.values())
-    if total == 0:
-        return dist
     return {w: p / total for w, p in dist.items()}
 
 
@@ -216,8 +197,7 @@ def top_p_filter(dist, p):
     until the running total reaches p (the token that reaches p is kept), then
     renormalise.
     """
-    kept = {}
-    cum = 0.0
+    kept, cum = {}, 0.0
     for w, prob in sorted(dist.items(), key=lambda kv: (-kv[1], kv[0])):
         kept[w] = prob
         cum += prob
