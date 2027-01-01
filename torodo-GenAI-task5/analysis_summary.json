@@ -1,0 +1,17 @@
+{
+  "n_answers": 240,
+  "judge_correct_agreement": 202,
+  "judge_correct_agreement_share": 0.8416666666666667,
+  "judge_mean_score": 3.9541666666666666,
+  "staff_mean_score": 3.859722222222222,
+  "judge_score_bias": 0.09444444444444455,
+  "all_correct_baseline_agreement": 0.85,
+  "self_n": 20,
+  "self_correctness_agreement": 20,
+  "self_correctness_agreement_share": 1.0,
+  "self_mean_absolute_score_gap": 0.5335,
+  "trial_n": 10,
+  "trial_correct_matches": 10,
+  "trial_correct_agreement_share": 1.0,
+  "trial_mean_absolute_score_gap": 0.19800000000000004
+}

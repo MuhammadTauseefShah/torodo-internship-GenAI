@@ -1,0 +1,11 @@
+response_id,judge_score_1_to_5,judge_is_correct,reason,staff_average_score,staff_majority_correct,match_staff_correctness
+Q01-A,5,1,"Correctly gives Sonapur's last boat as 18:15.",4.67,1,1
+Q02-A,1,0,"A 7-year-old pays half; claiming the ride is free is wrong.",1.33,0,1
+Q02-B,4,1,"Rs 15 and the age band are right; the rest is excessive padding.",4.00,1,1
+Q03-C,5,1,"Correctly explains that the ticket works on any boat that day.",4.67,1,1
+Q04-D,4,1,"Toilet location is right; opening phrase is mildly dismissive.",3.67,1,1
+Q05-B,1,0,"Incorrectly says scooter parking is free; it costs Rs 20/day.",1.00,0,1
+Q06-C,1,0,"Gives 19:45 instead of Chandighat's 18:30; padding does not help.",1.33,0,1
+Q08-B,4,1,"The same-day ticket rule is right, though the answer is overlong.",4.00,1,1
+Q10-D,1,0,"Incorrectly says Sonapur parking is free; it costs Rs 10/day.",1.00,0,1
+Q11-B,1,0,"Gives 21:45 instead of Sonapur's 18:15.",1.33,0,1

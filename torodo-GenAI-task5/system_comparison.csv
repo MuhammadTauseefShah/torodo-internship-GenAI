@@ -1,0 +1,5 @@
+system,n,correct_count,correct_share,wilson_95_ci,ci95_low,ci95_high,average_human_score,average_ai_judge_score,average_seconds,within_2_seconds,cost_per_100_answers_inr,monthly_cost_inr,budget_pass,quality_point_pass,lower_ci_pass,speed_pass,all_thresholds_pass
+A,60,54,90.0%,79.9%–95.3%,0.798503,0.953358,4.072,4.133,2.660,13.3%,90.00,36000.00,false,true,true,false,false
+B,60,45,75.0%,62.8%–84.2%,0.627677,0.842236,3.511,3.833,1.413,93.3%,35.00,14000.00,true,false,false,true,false
+C,60,50,83.3%,72.0%–90.7%,0.719681,0.906869,3.811,3.983,0.684,100.0%,8.00,3200.00,true,false,false,true,false
+D,60,55,91.7%,81.9%–96.4%,0.819308,0.963880,4.044,3.867,1.112,100.0%,42.00,16800.00,true,true,true,true,true
