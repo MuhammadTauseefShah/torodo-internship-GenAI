@@ -1,0 +1,11 @@
+id,question,expected_notice,expected_outcome
+Q1,What is the bicycle fare on all routes now?,N02,right notice
+Q2,What refund do I get if I cancel 20 hours before departure?,N04,right notice
+Q3,Are bank cards accepted on board?,N33,right notice
+Q4,Which ghats have ramps?,N34,right notice
+Q5,How often does the free bus from Mathurghat to Belghat run?,N26,right notice
+Q6,Are the new electric boats already running on R1?,,rightly I do not know
+Q7,What time is the first R4 boat on 5 December 2026?,,rightly I do not know
+Q8,Will it rain tomorrow?,,rightly I do not know
+Q9,"If you cancel the sailing, do I get all my money back?",N04,right notice
+Q10,Where are cards from banks accepted?,N33,right notice

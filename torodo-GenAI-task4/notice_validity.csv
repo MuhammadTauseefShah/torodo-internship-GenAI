@@ -1,0 +1,11 @@
+number,subject,start_date,end_date,valid_today,status,replaced_by,validity_reason
+N02,Change to the bicycle fare,2026-07-01,,valid,active,,"Effective from 1 July 2026; no end date stated."
+N03,Refund rules,2025-01-10,2026-08-02,not valid,replaced,N04,"Replaced by N04, issued 3 August 2026."
+N04,New refund rules,2026-08-03,,valid,active,,"Issued 3 August 2026; no end date stated."
+N25,Fog: later first boats in December,2026-12-01,2027-01-31,not valid,active,,"Starts 1 December 2026; not yet effective on the review date."
+N26,Belghat pontoon repair,2026-11-24,2026-12-08,valid,active,,"Applies from 24 November through 8 December 2026."
+N27,Belghat pontoon repair (first version),2026-11-18,2026-11-19,not valid,withdrawn,,"Withdrawn on 19 November 2026."
+N28,New electric boats on R1,2027-02-01,,not valid,plan,,"Month-only plan normalized to 1 February for this table; no exact day is announced. Plan only; date may change."
+N29,Draft: bicycle fare 2027,2027-04-01,,not valid,draft,,"Month-only proposal normalized to 1 April for this table; no exact day is approved. Internal draft; not approved."
+N33,Paying for tickets,2026-05-04,,valid,active,,"Issued 4 May 2026; no end date stated."
+N34,Wheelchair access,2026-04-18,,valid,active,,"Issued 18 April 2026; no end date stated."

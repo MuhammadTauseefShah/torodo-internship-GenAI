@@ -1,0 +1,11 @@
+id,question,expected_notice,expected_outcome,notice_number,answer,source_sentence,score,outcome
+Q1,What is the bicycle fare on all routes now?,N02,right notice,N02,From 1 July 2026 the fare for a bicycle is Rs 15 on all routes. [N02],From 1 July 2026 the fare for a bicycle is Rs 15 on all routes.,0.401,right notice
+Q2,What refund do I get if I cancel 20 hours before departure?,N04,right notice,N04,Cancelled 12 hours or more before departure: 90% back. [N04],Cancelled 12 hours or more before departure: 90% back.,0.514,right notice
+Q3,Are bank cards accepted on board?,N33,right notice,N33,"Cards from banks are not accepted on board, only at the Chandighat and Nayaghat offices. [N33]","Cards from banks are not accepted on board, only at the Chandighat and Nayaghat offices.",0.409,right notice
+Q4,Which ghats have ramps?,N34,right notice,N34,"Chandighat, Nayaghat and Sonapur have ramps. [N34]","Chandighat, Nayaghat and Sonapur have ramps.",0.291,right notice
+Q5,How often does the free bus from Mathurghat to Belghat run?,N26,right notice,N26,A free bus runs between Mathurghat and Belghat every 30 minutes from 07:00 to 19:00. [N26],A free bus runs between Mathurghat and Belghat every 30 minutes from 07:00 to 19:00.,0.425,right notice
+Q6,Are the new electric boats already running on R1?,,rightly I do not know,,I could not find this in our notices. Please ask at the ghat office.,,0.136,rightly I do not know
+Q7,What time is the first R4 boat on 5 December 2026?,,rightly I do not know,,I could not find this in our notices. Please ask at the ghat office.,,0.221,rightly I do not know
+Q8,Will it rain tomorrow?,,rightly I do not know,,I could not find this in our notices. Please ask at the ghat office.,,0.000,rightly I do not know
+Q9,"If you cancel the sailing, do I get all my money back?",N04,right notice,N04,"If we cancel the sailing, you get all your money back. [N04]","If we cancel the sailing, you get all your money back.",0.381,right notice
+Q10,Where are cards from banks accepted?,N33,right notice,N33,"Cards from banks are not accepted on board, only at the Chandighat and Nayaghat offices. [N33]","Cards from banks are not accepted on board, only at the Chandighat and Nayaghat offices.",0.457,right notice
